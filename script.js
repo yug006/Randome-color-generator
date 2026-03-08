@@ -12,9 +12,9 @@ btn.addEventListener("click",()=>{
 let string = ""
 
 for (let i = 0; i < 6; i++) {
-let  randomeidx =  Math.floor(Math.random()*16)
+let  randomidx =  Math.floor(Math.random()*16)
 
-string+=hex[randomeidx]
+string+=hex[randomidx]
 }
 let color = "#" + string
 colorBox.style.backgroundColor = color
